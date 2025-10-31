@@ -7,7 +7,7 @@ import { DisciplineModule } from './modules/discipline/discipline.module';
 import { CourseDisciplineModule } from './modules/course-discipline/course-discipline.module';
 
 @Module({
-  imports: [MongooseModule.forRoot('mongodb://localhost/prova-1b'), CourseModule, DisciplineModule, CourseDisciplineModule],
+  imports: [MongooseModule.forRoot('mongodb://localhost/tcc-test'), CourseModule, DisciplineModule, CourseDisciplineModule],
   controllers: [AppController],
   providers: [AppService],
 })
